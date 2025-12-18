@@ -1,0 +1,136 @@
+---- Minecraft Chunk IO Error Report ----
+// Welp
+
+Time: 2025-12-18 15:13:54
+Description: Chunk load failure
+
+java.io.EOFException
+	at java.base/java.io.DataInputStream.readUnsignedByte(DataInputStream.java:302)
+	at java.base/java.io.DataInputStream.readByte(DataInputStream.java:280)
+	at uz$1.d(SourceFile:80)
+	at uz$1.a(SourceFile:69)
+	at uz$1.c(SourceFile:64)
+	at vf$1.d(SourceFile:51)
+	at vf$1.a(SourceFile:34)
+	at vf$1.c(SourceFile:29)
+	at uz.a(SourceFile:501)
+	at uz$1.d(SourceFile:82)
+	at uz$1.a(SourceFile:69)
+	at uz$1.c(SourceFile:64)
+	at uz.a(SourceFile:501)
+	at uz$1.d(SourceFile:82)
+	at uz$1.a(SourceFile:69)
+	at uz$1.c(SourceFile:64)
+	at vf$1.d(SourceFile:51)
+	at vf$1.a(SourceFile:34)
+	at vf$1.c(SourceFile:29)
+	at uz.a(SourceFile:501)
+	at uz$1.d(SourceFile:82)
+	at uz$1.a(SourceFile:69)
+	at uz$1.c(SourceFile:64)
+	at vm.a(SourceFile:192)
+	at vm.c(SourceFile:187)
+	at vm.a(SourceFile:111)
+	at vm.a(SourceFile:107)
+	at ery.a(SourceFile:59)
+	at ert.b(SourceFile:196)
+	at ert.a(SourceFile:247)
+	at cbu.a(SourceFile:22)
+	at cbw$c.run(SourceFile:50)
+	at bhs.a(SourceFile:297)
+	at cbq.f(SourceFile:50)
+	at cbq.run(SourceFile:62)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: IO-Worker-36
+Stacktrace:
+	at java.base/java.io.DataInputStream.readUnsignedByte(DataInputStream.java:302)
+	at java.base/java.io.DataInputStream.readByte(DataInputStream.java:280)
+	at uz$1.d(SourceFile:80)
+	at uz$1.a(SourceFile:69)
+	at uz$1.c(SourceFile:64)
+	at vf$1.d(SourceFile:51)
+	at vf$1.a(SourceFile:34)
+	at vf$1.c(SourceFile:29)
+	at uz.a(SourceFile:501)
+	at uz$1.d(SourceFile:82)
+	at uz$1.a(SourceFile:69)
+	at uz$1.c(SourceFile:64)
+	at uz.a(SourceFile:501)
+	at uz$1.d(SourceFile:82)
+	at uz$1.a(SourceFile:69)
+	at uz$1.c(SourceFile:64)
+	at vf$1.d(SourceFile:51)
+	at vf$1.a(SourceFile:34)
+	at vf$1.c(SourceFile:29)
+	at uz.a(SourceFile:501)
+	at uz$1.d(SourceFile:82)
+	at uz$1.a(SourceFile:69)
+	at uz$1.c(SourceFile:64)
+	at vm.a(SourceFile:192)
+	at vm.c(SourceFile:187)
+	at vm.a(SourceFile:111)
+	at vm.a(SourceFile:107)
+	at ery.a(SourceFile:59)
+	at ert.b(SourceFile:196)
+	at ert.a(SourceFile:247)
+	at cbu.a(SourceFile:22)
+	at cbw$c.run(SourceFile:50)
+	at bhs.a(SourceFile:297)
+	at cbq.f(SourceFile:50)
+
+-- Chunk Info --
+Details:
+	Level: world
+	Dimension: minecraft:overworld
+	Storage: chunk
+	Position: [22, 26]
+Stacktrace:
+	at net.minecraft.server.MinecraftServer.a(SourceFile:2183)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.11
+	Minecraft Version ID: 1.21.11
+	Operating System: Mac OS X (aarch64) version 14.8
+	Java Version: 25.0.1, Oracle Corporation
+	Java VM Version: Java HotSpot(TM) 64-Bit Server VM (mixed mode, sharing), Oracle Corporation
+	Memory: 2761869408 bytes (2633 MiB) / 4294967296 bytes (4096 MiB) up to 4294967296 bytes (4096 MiB)
+	CPUs: 11
+	Processor Vendor: Apple Inc.
+	Processor Name: Apple M3 Pro
+	Identifier: Apple Inc. Family 0x8765edea Model 0 Stepping 0
+	Microarchitecture: ARM64 SoC: Everest + Sawtooth
+	Frequency (GHz): 4.06
+	Number of physical packages: 1
+	Number of physical CPUs: 11
+	Number of logical CPUs: 11
+	Graphics card #0 name: Apple M3 Pro
+	Graphics card #0 vendor: Apple (0x106b)
+	Graphics card #0 VRAM (MiB): 0.00
+	Graphics card #0 deviceId: unknown
+	Graphics card #0 versionInfo: unknown
+	Memory slot #0 capacity (MiB): 0.00
+	Memory slot #0 clockSpeed (GHz): 0.00
+	Memory slot #0 type: unknown
+	Virtual memory max (MiB): 24576.00
+	Virtual memory used (MiB): 17009.05
+	Swap memory total (MiB): 6144.00
+	Swap memory used (MiB): 4409.81
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 221169.50, total: 471482.09
+	Space in storage for workdir (MiB): available: 221169.50, total: 471482.09
+	JVM Flags: 20 total; -Xms4G -Xmx4G -XX:+UseG1GC -XX:+ParallelRefProcEnabled -XX:MaxGCPauseMillis=200 -XX:+UnlockExperimentalVMOptions -XX:+DisableExplicitGC -XX:+AlwaysPreTouch -XX:G1NewSizePercent=30 -XX:G1MaxNewSizePercent=40 -XX:G1HeapRegionSize=8M -XX:G1ReservePercent=20 -XX:G1HeapWastePercent=5 -XX:G1MixedGCCountTarget=4 -XX:InitiatingHeapOccupancyPercent=15 -XX:G1MixedGCLiveThresholdPercent=90 -XX:G1RSetUpdatingPauseTimePercent=5 -XX:SurvivorRatio=32 -XX:+PerfDisableSharedMem -XX:MaxTenuringThreshold=1
+	Debug Flags: 0 total; 

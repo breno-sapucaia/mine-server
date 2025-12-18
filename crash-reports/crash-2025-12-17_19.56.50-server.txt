@@ -1,0 +1,88 @@
+---- Minecraft Crash Report ----
+// Don't be sad. I'll do better next time, I promise!
+
+Time: 2025-12-17 19:56:50
+Description: Exception ticking world
+
+java.lang.OutOfMemoryError: Java heap space
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Server thread
+Stacktrace:
+	at axf.a(SourceFile:1878)
+
+-- Affected level --
+Details:
+	All players: 1 total; axg{name=gmontf01, id=3, pos=(-512.6999999880791, 69.0, 1412.984617282561), mode=SURVIVAL, permission=permission level: ALL}
+	Chunk stats: 10844
+	Level dimension: minecraft:overworld
+	Level spawn location: World: (600,69,1200), Section: (at 8,5,0 in 37,4,75; chunk contains blocks 592,-64,1200 to 607,319,1215), Region: (1,2; contains chunks 32,64 to 63,95, blocks 512,-64,1024 to 1023,319,1535)
+	Level time: 987443 game time, 1144889 day time
+	Level name: world
+	Level game mode: Game mode: survival (ID 0). Hardcore: false. Commands: false
+	Level weather: Rain time: 2911 (now: true), thunder time: 12794 (now: false)
+	Known server brands: vanilla
+	Removed feature flags: 
+	Level was modded: false
+	Level storage version: 0x04ABD - Anvil
+	Loaded entity count: 478
+Stacktrace:
+	at axf.a(SourceFile:1878)
+	at net.minecraft.server.MinecraftServer.c(SourceFile:1148)
+	at net.minecraft.server.MinecraftServer.a(SourceFile:1016)
+	at ary.a(SourceFile:318)
+	at net.minecraft.server.MinecraftServer.b(SourceFile:1049)
+	at net.minecraft.server.MinecraftServer.A(SourceFile:771)
+	at net.minecraft.server.MinecraftServer.a(SourceFile:301)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.11
+	Minecraft Version ID: 1.21.11
+	Operating System: Mac OS X (aarch64) version 14.8
+	Java Version: 25.0.1, Oracle Corporation
+	Java VM Version: Java HotSpot(TM) 64-Bit Server VM (mixed mode, sharing), Oracle Corporation
+	Memory: 2202136 bytes (2 MiB) / 1073741824 bytes (1024 MiB) up to 1073741824 bytes (1024 MiB)
+	CPUs: 11
+	Processor Vendor: Apple Inc.
+	Processor Name: Apple M3 Pro
+	Identifier: Apple Inc. Family 0x8765edea Model 0 Stepping 0
+	Microarchitecture: ARM64 SoC: Everest + Sawtooth
+	Frequency (GHz): 4.06
+	Number of physical packages: 1
+	Number of physical CPUs: 11
+	Number of logical CPUs: 11
+	Graphics card #0 name: Apple M3 Pro
+	Graphics card #0 vendor: Apple (0x106b)
+	Graphics card #0 VRAM (MiB): 0.00
+	Graphics card #0 deviceId: unknown
+	Graphics card #0 versionInfo: unknown
+	Memory slot #0 capacity (MiB): 0.00
+	Memory slot #0 clockSpeed (GHz): 0.00
+	Memory slot #0 type: unknown
+	Virtual memory max (MiB): 31744.00
+	Virtual memory used (MiB): 27892.36
+	Swap memory total (MiB): 13312.00
+	Swap memory used (MiB): 12480.06
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 213281.03, total: 471482.09
+	Space in storage for workdir (MiB): available: 213281.03, total: 471482.09
+	JVM Flags: 2 total; -Xmx1024M -Xms1024M
+	Debug Flags: 0 total; 
+	Server Running: true
+	Player Count: 3 / 20; [axg['gmontf01'/3, l='ServerLevel[world]', x=-512.70, y=69.00, z=1412.98], axg['Masabe'/343, l='ServerLevel[world]', x=-315.16, y=54.00, z=282.82], axg['douglasdoqpek'/2014, l='ServerLevel[world]', x=-315.16, y=54.00, z=282.82]]
+	Active Data Packs: vanilla
+	Available Data Packs: minecart_improvements, redstone_experiments, trade_rebalance, vanilla
+	Enabled Feature Flags: minecraft:vanilla
+	World Generation: Stable
+	World Seed: 6918385629675787726
+	Suppressed Exceptions: ~~NONE~~
+	Is Modded: Probably not. Server jar signature and brand is untouched
+	Type: Dedicated Server (map_server.txt)

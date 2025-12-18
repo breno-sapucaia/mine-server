@@ -1,0 +1,173 @@
+[14:51:32] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[14:51:32] [ServerMain/INFO]: Loaded 1470 recipes
+[14:51:32] [ServerMain/INFO]: Loaded 1584 advancements
+[14:51:32] [Server thread/INFO]: Starting minecraft server version 1.21.11
+[14:51:32] [Server thread/INFO]: Loading properties
+[14:51:32] [Server thread/INFO]: Default game type: SURVIVAL
+[14:51:32] [Server thread/INFO]: Generating keypair
+[14:51:32] [Server thread/INFO]: Starting Minecraft server on 0.0.0.0:25565
+[14:51:33] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[14:51:33] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[14:51:33] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[14:51:33] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[14:51:33] [Server thread/INFO]: Preparing level "world"
+[14:51:33] [Server thread/INFO]: Loading 0 persistent chunks...
+[14:51:33] [Server thread/INFO]: Preparing spawn area: 100%
+[14:51:33] [Server thread/INFO]: Time elapsed: 13 ms
+[14:51:33] [Server thread/INFO]: Done (0.184s)! For help, type "help"
+[14:52:33] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[14:53:37] [Server thread/INFO]: Masabe[/192.168.1.13:54956] logged in with entity id 63 at (711.4078848898985, 72.0, 1082.7813182169575)
+[14:53:37] [Server thread/INFO]: Masabe joined the game
+[15:13:54] [IO-Worker-32/WARN]: Failed to read chunk [22, 26]
+vr: Loading NBT data
+	at uz.a(SourceFile:507)
+	at uz$1.d(SourceFile:82)
+	at uz$1.a(SourceFile:69)
+	at uz$1.c(SourceFile:64)
+	at uz.a(SourceFile:501)
+	at uz$1.d(SourceFile:82)
+	at uz$1.a(SourceFile:69)
+	at uz$1.c(SourceFile:64)
+	at vf$1.d(SourceFile:51)
+	at vf$1.a(SourceFile:34)
+	at vf$1.c(SourceFile:29)
+	at uz.a(SourceFile:501)
+	at uz$1.d(SourceFile:82)
+	at uz$1.a(SourceFile:69)
+	at uz$1.c(SourceFile:64)
+	at vm.a(SourceFile:192)
+	at vm.c(SourceFile:187)
+	at vm.a(SourceFile:111)
+	at vm.a(SourceFile:107)
+	at ery.a(SourceFile:59)
+	at ert.b(SourceFile:196)
+	at ert.a(SourceFile:247)
+	at cbu.a(SourceFile:22)
+	at cbw$c.run(SourceFile:50)
+	at bhs.a(SourceFile:297)
+	at cbq.f(SourceFile:50)
+	at cbq.run(SourceFile:62)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: java.io.EOFException
+	at java.base/java.io.DataInputStream.readUnsignedByte(DataInputStream.java:302)
+	at java.base/java.io.DataInputStream.readByte(DataInputStream.java:280)
+	at uz$1.d(SourceFile:80)
+	at uz$1.a(SourceFile:69)
+	at uz$1.c(SourceFile:64)
+	at vf$1.d(SourceFile:51)
+	at vf$1.a(SourceFile:34)
+	at vf$1.c(SourceFile:29)
+	at uz.a(SourceFile:501)
+	... 29 more
+[15:13:54] [Server thread/ERROR]: Failed to load chunk 22,26
+java.io.EOFException
+	at java.base/java.io.DataInputStream.readUnsignedByte(DataInputStream.java:302)
+	at java.base/java.io.DataInputStream.readByte(DataInputStream.java:280)
+	at uz$1.d(SourceFile:80)
+	at uz$1.a(SourceFile:69)
+	at uz$1.c(SourceFile:64)
+	at vf$1.d(SourceFile:51)
+	at vf$1.a(SourceFile:34)
+	at vf$1.c(SourceFile:29)
+	at uz.a(SourceFile:501)
+	at uz$1.d(SourceFile:82)
+	at uz$1.a(SourceFile:69)
+	at uz$1.c(SourceFile:64)
+	at uz.a(SourceFile:501)
+	at uz$1.d(SourceFile:82)
+	at uz$1.a(SourceFile:69)
+	at uz$1.c(SourceFile:64)
+	at vf$1.d(SourceFile:51)
+	at vf$1.a(SourceFile:34)
+	at vf$1.c(SourceFile:29)
+	at uz.a(SourceFile:501)
+	at uz$1.d(SourceFile:82)
+	at uz$1.a(SourceFile:69)
+	at uz$1.c(SourceFile:64)
+	at vm.a(SourceFile:192)
+	at vm.c(SourceFile:187)
+	at vm.a(SourceFile:111)
+	at vm.a(SourceFile:107)
+	at ery.a(SourceFile:59)
+	at ert.b(SourceFile:196)
+	at ert.a(SourceFile:247)
+	at cbu.a(SourceFile:22)
+	at cbw$c.run(SourceFile:50)
+	at bhs.a(SourceFile:297)
+	at cbq.f(SourceFile:50)
+	at cbq.run(SourceFile:62)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[15:13:54] [IO-Worker-36/INFO]: Saved details to debug/chunk-world-2025-12-18_15.13.54-server.txt
+[15:13:54] [IO-Worker-32/WARN]: Failed to bulk scan chunk [22, 26]
+java.io.EOFException
+	at java.base/java.io.DataInputStream.readUnsignedByte(DataInputStream.java:302)
+	at java.base/java.io.DataInputStream.readByte(DataInputStream.java:280)
+	at uz$1.b(SourceFile:165)
+	at wb$b.a(SourceFile:46)
+	at vf$1.b(SourceFile:121)
+	at uz$1.b(SourceFile:167)
+	at uz$1.b(SourceFile:167)
+	at wb$b.a(SourceFile:46)
+	at vf$1.b(SourceFile:121)
+	at uz$1.c(SourceFile:118)
+	at uz$1.a(SourceFile:94)
+	at vm.a(SourceFile:140)
+	at ery.a(SourceFile:67)
+	at ert.b(SourceFile:233)
+	at ert.a(SourceFile:247)
+	at cbu.a(SourceFile:22)
+	at cbw$c.run(SourceFile:50)
+	at bhs.a(SourceFile:297)
+	at cbq.f(SourceFile:50)
+	at cbq.run(SourceFile:62)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[15:13:54] [Worker-Main-13/WARN]: Failed to scan chunk [22, 26]
+java.util.concurrent.CompletionException: java.io.EOFException
+	at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323)
+	at java.base/java.util.concurrent.CompletableFuture.reportJoin(CompletableFuture.java:457)
+	at java.base/java.util.concurrent.CompletableFuture.join(CompletableFuture.java:2139)
+	at ert.a(SourceFile:148)
+	at dvu$2.tryAdvance(SourceFile:263)
+	at java.base/java.util.Spliterator.forEachRemaining(Spliterator.java:332)
+	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:803)
+	at ert.c(SourceFile:141)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1781)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+Caused by: java.io.EOFException
+	at java.base/java.io.DataInputStream.readUnsignedByte(DataInputStream.java:302)
+	at java.base/java.io.DataInputStream.readByte(DataInputStream.java:280)
+	at uz$1.b(SourceFile:165)
+	at wb$b.a(SourceFile:46)
+	at vf$1.b(SourceFile:121)
+	at uz$1.b(SourceFile:167)
+	at uz$1.b(SourceFile:167)
+	at wb$b.a(SourceFile:46)
+	at vf$1.b(SourceFile:121)
+	at uz$1.c(SourceFile:118)
+	at uz$1.a(SourceFile:94)
+	at vm.a(SourceFile:140)
+	at ery.a(SourceFile:67)
+	at ert.b(SourceFile:233)
+	at ert.a(SourceFile:247)
+	at cbu.a(SourceFile:22)
+	at cbw$c.run(SourceFile:50)
+	at bhs.a(SourceFile:297)
+	at cbq.f(SourceFile:50)
+	at cbq.run(SourceFile:62)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+[15:48:19] [Server thread/INFO]: gmontf01[/191.183.38.13:17396] logged in with entity id 14796 at (579.3000000119209, 67.0, 1158.4904162425664)
+[15:48:19] [Server thread/INFO]: gmontf01 joined the game
+[16:27:16] [Server thread/INFO]: Masabe lost connection: Disconnected
+[16:27:16] [Server thread/INFO]: Masabe left the game
